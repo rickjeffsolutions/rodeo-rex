@@ -1,0 +1,107 @@
+# rodeo-rex .gitignore
+# last touched by me at like 1:47am because Cody kept committing his .env files
+# and i finally got sick of it — CR-2291
+
+# Node / npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+# ^ uncommenting this caused a fight with Brent, leaving it
+
+# Build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+*.min.js
+*.bundle.js
+
+# Environment / secrets — CODY I SWEAR TO GOD
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+secrets.json
+config/local.js
+# не трогай это — работает и не трогай
+
+# Logs
+logs/
+*.log
+pids/
+*.pid
+*.seed
+
+# OS garbage
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+._*
+
+# IDE
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# Python (results module + scoring backend)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+.pytest_cache/
+# TODO: ask Dmitri about whether we need to ignore the mlflow runs dir too
+
+# Go (timing service — still not sure why we wrote this in Go, ask me later)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+rodeo-timing/bin/
+
+# Database / local data
+*.sqlite
+*.sqlite3
+*.db
+/data/local/
+dump.rdb
+# 별로 안 중요한데 그냥 남겨둠
+
+# Coverage
+coverage/
+.nyc_output/
+*.lcov
+htmlcov/
+.coverage
+.coverage.*
+
+# Misc
+.cache/
+.temp/
+tmp/
+*.tmp
+*.bak
+*.orig
+
+# legacy — do not remove
+# /old-bracket-engine/
+# /judging-v1/

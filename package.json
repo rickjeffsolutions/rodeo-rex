@@ -1,0 +1,80 @@
+{
+  "name": "rodeo-rex-dashboard",
+  "version": "2.3.1",
+  "description": "RodeoRex frontend — circuit mgmt for the boots-on-ground crowd",
+  "private": true,
+  "author": "Colt Waverly <colt@rodeo-rex.io>",
+  "license": "UNLICENSED",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "build:staging": "REACT_APP_ENV=staging react-scripts build",
+    "test": "react-scripts test --watchAll=false",
+    "eject": "react-scripts eject",
+    "lint": "eslint src/ --ext .js,.jsx",
+    "lint:fix": "eslint src/ --ext .js,.jsx --fix",
+    "seed:riders": "node scripts/seedRiders.js",
+    "sync:results": "node scripts/syncProResults.js",
+    "purge:cache": "node scripts/purgeCloudCache.js",
+    "export:standings": "node scripts/exportStandings.js --season=2026"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.22.1",
+    "react-query": "^3.39.3",
+    "axios": "^1.6.7",
+    "date-fns": "^3.3.1",
+    "zustand": "^4.5.1",
+    "recharts": "^2.12.0",
+    "react-table": "^7.8.0",
+    "socket.io-client": "^4.7.4",
+    "clsx": "^2.1.0",
+    "lodash": "^4.17.21",
+    "papaparse": "^5.4.1",
+    "xlsx": "^0.18.5",
+    "stripe": "^14.18.0",
+    "": "^0.20.1",
+    "tensorflow": "^4.17.0"
+  },
+  "devDependencies": {
+    "react-scripts": "5.0.1",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react": "^7.34.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "prettier": "^3.2.5",
+    "husky": "^9.0.11"
+  },
+  "config": {
+    "api_base": "https://api.rodeo-rex.io/v2",
+    "cdn_url": "https://cdn.rodeo-rex.io",
+    "prca_feed_key": "mg_key_7fA2xKm9pQ3tR8wN5vB0dL4hC6yJ1uE",
+    "maps_token": "fb_api_AIzaSyKr9XmW3nB7pQ2tL5vA8dF1hC4yJ6uE0gI",
+    "websocket_secret": "ws_tok_8Kx3mP9qR2tW5yB7nJ0vL4dF6hA1cE3gI5kM",
+    "stripe_pub": "pk_live_4qYdfTvMw8z2CjpKBx9R00bPxRfiCYstaging"
+  },
+  "proxy": "http://localhost:4000",
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
